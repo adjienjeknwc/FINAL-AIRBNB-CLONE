@@ -1,0 +1,33 @@
+node_modules
+.env
+.env.production
+.env.development# Node modules
+node_modules/
+
+# Env files
+.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Builds
+dist/
+build/
+.next/
+out/
+
+# macOS system files
+.DS_Store
+
+# vscode settings
+.vscode/
+
+# Temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
